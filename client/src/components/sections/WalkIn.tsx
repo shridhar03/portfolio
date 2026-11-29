@@ -125,11 +125,7 @@ export function WalkIn() {
           { autoAlpha: 0, y: DIST.md, duration: 0.08, stagger: 0.025 },
           0.38,
         )
-        .to(
-          '[data-walk-stage]',
-          { scale: 0.86, yPercent: -4, autoAlpha: 0, duration: 0.45 },
-          0.55,
-        )
+        .to('[data-walk-stage]', { scale: 0.86, yPercent: -4, autoAlpha: 0, duration: 0.45 }, 0.55)
 
       return () => {
         alive = false
