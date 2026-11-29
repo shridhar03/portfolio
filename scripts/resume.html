@@ -1,0 +1,259 @@
+<!doctype html>
+<!-- Source of client/public/Shridhar_Chavan_Resume.pdf. Edit here, then `npm run resume`.
+     Facts only from shared/profile.json + shared/projects.json. No phone number. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shridhar Sudam Chavan — Resume</title>
+<style>
+  /* FONTS */
+  @page { size: A4; margin: 13mm 14mm 12mm; }
+  :root { --ink:#141212; --muted:#57514c; --accent:#b3170f; --rule:#d9d1c6; --chip:#f4f1ec; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: B, sans-serif; color: var(--ink); font-size: 9.1pt; line-height: 1.42; }
+  a { color: inherit; text-decoration: none; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px;
+    padding-bottom: 9px; border-bottom: 2.2px solid var(--accent); }
+  h1 { font-family: D, sans-serif; font-weight: 800; font-size: 25pt;
+    letter-spacing: -0.02em; line-height: 1; text-transform: uppercase; }
+  h1 span { color: var(--accent); }
+  .headline { margin-top: 6px; font-size: 10pt; font-weight: 600; color: var(--muted); }
+  .contact { text-align: right; font-size: 8.5pt; line-height: 1.6; color: var(--muted); white-space: nowrap; }
+  .contact b { color: var(--ink); font-weight: 600; }
+  section { margin-top: 12px; }
+  h2 { font-size: 8.6pt; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent); display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  h2::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+  .summary { font-size: 9.3pt; }
+  .skills { display: grid; grid-template-columns: 118px 1fr; row-gap: 3px; column-gap: 10px; }
+  .skills dt { font-weight: 700; }
+  .skills dd { color: #2b2725; }
+  .entry { break-inside: avoid; margin-bottom: 8px; }
+  .entry:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .title { font-weight: 700; font-size: 9.8pt; }
+  .title .org { font-weight: 500; color: var(--muted); }
+  .when { font-size: 8.4pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .link { font-size: 8.2pt; color: var(--accent); font-weight: 500; }
+  .stack { font-size: 8.2pt; color: var(--muted); margin-top: 1px; }
+  ul { margin: 3px 0 0 14px; }
+  li { margin-top: 1.5px; padding-left: 2px; }
+  li::marker { color: var(--accent); }
+  .desc { margin-top: 2px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; }
+  .compact .entry { margin-bottom: 5px; }
+  .small { font-size: 8.6pt; color: var(--muted); }
+  .list2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 22px; row-gap: 3px; }
+  .list2 div b { font-weight: 600; }
+  .list2 div span { color: var(--muted); }
+  .pb { break-before: page; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Shridhar <span>Sudam</span> Chavan</h1>
+    <div class="headline">MERN Developer · Assistant Professor · Freelancer · AI/ML &amp; NLP Builder</div>
+  </div>
+  <div class="contact">
+    Satara, Maharashtra, India<br>
+    <b>shridharchavan03@gmail.com</b><br>
+    <a href="https://www.linkedin.com/in/shridhar-chavan/">linkedin.com/in/shridhar-chavan</a><br>
+    <a href="https://github.com/shridhar03">github.com/shridhar03</a> ·
+    <a href="https://shridhar03.github.io/portfolio/">Portfolio</a>
+  </div>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p class="summary">MCA graduate (GPA 8.74/10) and UGC NET qualified (Jan 2025) who builds fast, easy-to-use web software.
+    Works across the MERN stack and creative front-end: scroll-driven three.js and GSAP experiences, multilingual
+    sites (Marathi, English, Hindi), and LLM features such as a streaming resume chatbot with NLP intent detection.
+    Ships with AI-assisted “vibe coding” in Claude Code, automated tests and CI deploys. Seven projects live on the web.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>MERN &amp; back end</dt><dd>MongoDB, Express.js, React 19, Node.js, Zod, REST APIs, server-sent events</dd>
+    <dt>Front end</dt><dd>TypeScript, JavaScript, Next.js, Vite, HTML, CSS, Tailwind CSS, Bootstrap, Sass</dd>
+    <dt>Creative web &amp; 3D</dt><dd>three.js, React Three Fiber, GLSL shaders, GSAP + ScrollTrigger, Lenis, Framer Motion, Canvas, Web Audio API</dd>
+    <dt>AI/ML &amp; NLP</dt><dd>LLM integration (Claude API), NLP (intent detection, sentiment), Machine Learning fundamentals, Google Cloud ML, Azure ML</dd>
+    <dt>Data &amp; cloud</dt><dd>MongoDB, MySQL, Supabase, Firebase, Google Cloud</dd>
+    <dt>Workflow</dt><dd>Git, GitHub Actions, GitHub Pages, Vercel, Playwright, Vibe Coding with Claude Code</dd>
+    <dt>Languages</dt><dd>JavaScript, TypeScript, C++, C, Java</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="entry">
+    <div class="row">
+      <div class="title">Freelance Web Developer <span class="org">· Independent</span></div>
+      <div class="when">2026 – Present</div>
+    </div>
+    <ul>
+      <li>Designs and ships custom websites end to end, from concept to a live GitHub Pages or Vercel deploy.</li>
+      <li>Built an immersive three.js site for a hotel and restaurant, and four interactive wedding invitations
+        (3D, scroll-animated, microphone-driven), in Marathi, English and Hindi where needed.</li>
+      <li>Added RSVP flows to Supabase (row-level security) and WhatsApp, plus 2D fallbacks for devices without WebGL.</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="row">
+      <div class="title">Trainee Frontend Developer <span class="org">· CodexLabz Technologies, Sangli</span></div>
+      <div class="when">Jan 2024 – Jun 2024</div>
+    </div>
+    <ul>
+      <li>Built a responsive web application with HTML, CSS and JavaScript.</li>
+      <li>Worked with the backend team to integrate data flow and dynamic content.</li>
+      <li>Fixed cross-browser compatibility issues.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Selected projects</h2>
+
+  <div class="entry">
+    <div class="row">
+      <div class="title">Portfolio with AI chatbot <span class="org">· MERN + Claude API</span></div>
+      <a class="link" href="https://shridhar03.github.io/portfolio/">shridhar03.github.io/portfolio</a>
+    </div>
+    <ul>
+      <li>Prerendered React 19 pages that hydrate after the hero image paints; GSAP scroll choreography and a React Three Fiber particle field.</li>
+      <li>“Ask Shridhar” chatbot that streams LLM answers from resume context; Express API with Zod validation, MongoDB, NLP intent detection and sentiment tagging.</li>
+    </ul>
+    <div class="stack">React 19 · TypeScript · Tailwind v4 · Express · MongoDB · Claude API · NLP · Playwright</div>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="title">Rajeshahi Vivah <span class="org">· 3D wedding invitation</span></div>
+      <a class="link" href="https://shridhar03.github.io/rajeshahi-vivah-invite/">shridhar03.github.io/rajeshahi-vivah-invite</a>
+    </div>
+    <ul>
+      <li>Scroll-driven 3D scenes with React Three Fiber and custom GLSL shaders, quality tiers and a 2D fallback without WebGL.</li>
+      <li>Marathi, English and Hindi with next-intl; personalised invitations by URL; RSVPs in Supabase with row-level security.</li>
+    </ul>
+    <div class="stack">Next.js 15 · React 19 · TypeScript · three.js · GLSL · GSAP · Supabase · GitHub Actions</div>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="title">MasterNotes UGC NET <span class="org">· exam-prep web app</span></div>
+      <a class="link" href="https://ugc-net-master-notes.vercel.app/">ugc-net-master-notes.vercel.app</a>
+    </div>
+    <ul>
+      <li>Unit-wise notes, unit tests and full mock tests for UGC NET Paper 1 and CS Paper 2, with answer explanations and no sign-up.</li>
+      <li>Separate how-to guide site with screenshots captured from the live app by Playwright.</li>
+    </ul>
+    <div class="stack">TypeScript · Vite · Tailwind CSS · Playwright · Vercel</div>
+  </div>
+</section>
+
+<section class="pb">
+  <div class="entry">
+    <div class="row">
+      <div class="title">Hotel Godavari <span class="org">· immersive restaurant website</span></div>
+      <a class="link" href="https://shridhar03.github.io/hotel-godavari-pure-veg/">shridhar03.github.io/hotel-godavari-pure-veg</a>
+    </div>
+    <ul>
+      <li>Shader water with waves and reflections; the camera travels downstream as you scroll; a 3D lazy-susan of dishes.</li>
+      <li>Menu with live search and GSAP Flip filters; three languages, light and dark themes, static fallback without WebGL.</li>
+    </ul>
+    <div class="stack">three.js · GLSL · JavaScript · Vite · GSAP · Lenis · Tailwind CSS</div>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div class="title">Interactive wedding invitations <span class="org">· three live sites</span></div>
+    </div>
+    <ul>
+      <li><b>Blow-the-Glitter Invite:</b> guests clear red glitter by blowing on the phone microphone (Web Audio API), then scroll through a curtain stage, envelope and flip calendar.
+        <a class="link" href="https://shridhar03.github.io/wedding-invite/">shridhar03.github.io/wedding-invite</a></li>
+      <li><b>Ram Mandir Invite:</b> GSAP ScrollTrigger scenes from a temple entry to the events, all set from one config file, RSVP to WhatsApp.
+        <a class="link" href="https://shridhar03.github.io/ram-mandir-invite/">shridhar03.github.io/ram-mandir-invite</a></li>
+      <li><b>Royal Gateway Invite:</b> tap-to-open gate, canvas rose petals, countdown, gallery and RSVP with reveal-on-scroll.
+        <a class="link" href="https://shridhar03.github.io/sanjana-shubham-wedding/">shridhar03.github.io/sanjana-shubham-wedding</a></li>
+    </ul>
+    <div class="stack">HTML · CSS · JavaScript · GSAP · ScrollTrigger · Canvas · Web Audio API · SVG</div>
+  </div>
+
+  <div class="two compact">
+    <div class="entry">
+      <div class="row"><div class="title">Solana Trading Bot</div><div class="when">2024</div></div>
+      <p class="desc">Chat-style command console for a Solana trading bot, backed by an Express and MySQL API.</p>
+      <div class="stack">Node.js · Express · MySQL · JavaScript</div>
+    </div>
+    <div class="entry">
+      <div class="row"><div class="title">Optimal Solutionizer</div><div class="when">2023</div></div>
+      <p class="desc">A mathematical calculator that finds optimal solutions to complex problems.</p>
+      <div class="stack">Next.js · React · Math.js · Sass · Firebase</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="two">
+    <div>
+      <div class="entry">
+        <div class="row"><div class="title">MCA <span class="org">· GPA 8.74 / 10</span></div><div class="when">2022 – 2024</div></div>
+        <div>Government College of Engineering, Karad</div>
+        <div class="small">Data Structures, Computer Networks, DBMS, Cloud Computing</div>
+      </div>
+      <div class="entry">
+        <div class="row"><div class="title">BA Economics <span class="org">· GPA 8.4 / 10</span></div><div class="when">2019 – 2022</div></div>
+        <div>Shivaji University, Kolhapur</div>
+        <div class="small">Indian Economy, Stock Market (BSE)</div>
+      </div>
+    </div>
+    <div>
+      <div class="entry">
+        <div class="row"><div class="title">UGC NET <span class="org">· Qualified</span></div><div class="when">Jan 2025</div></div>
+        <div class="small">National Eligibility Test for Assistant Professor</div>
+      </div>
+      <div class="entry">
+        <div class="row"><div class="title">HSC <span class="org">· 68.92%</span></div><div class="when">2019</div></div>
+        <div class="small">Maharashtra State Board</div>
+      </div>
+      <div class="entry">
+        <div class="row"><div class="title">SSC <span class="org">· 93.20%</span></div><div class="when">2017</div></div>
+        <div class="small">Maharashtra State Board</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <div class="list2">
+    <div><b>Google Cloud Professional Machine Learning</b> <span>· Google Cloud</span></div>
+    <div><b>Google Cloud Foundation</b> <span>· Google Cloud</span></div>
+    <div><b>Azure ML Fundamentals</b> <span>· Microsoft</span></div>
+    <div><b>Bootstrap Framework</b> <span>· Bootstrap</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Leadership &amp; achievements</h2>
+  <div class="list2">
+    <div><b>Aptitude Coordinator</b> <span>· TPO 2024 (MCA)</span></div>
+    <div><b>Organizer, TECH-Manch</b> <span>· Avishkar 2024, GCEK</span></div>
+    <div><b>General Secretary</b> <span>· Chh. Shivaji College, Satara · 2022</span></div>
+    <div><b>National-level Boxing participant</b> <span>· 2020</span></div>
+    <div><b>Maths Olympiad</b> <span>· 2018</span></div>
+    <div><b>Science Olympiad</b> <span>· 2016</span></div>
+    <div><b>LIC Student of the Year</b> <span>· 2016</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <p>Marathi (native) · Hindi · English</p>
+</section>
+
+</body>
+</html>

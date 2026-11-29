@@ -71,17 +71,17 @@ With an empty `.env` everything still works. Projects come from `shared/projects
 are kept in memory, emails are skipped and the chatbot runs in offline mode. Fill in values only for
 the services you want to try.
 
-| Command                                 | What it does                                                               |
-| --------------------------------------- | -------------------------------------------------------------------------- |
-| `npm run dev`                           | Client (Vite) + API (tsx watch) together; Vite proxies `/api`              |
-| `npm run build`                         | Builds the server, then the client (prerendered HTML, sitemap, robots.txt) |
-| `npm run preview -w client`             | Serves `client/dist` like the production host (clean URLs, 404, gzip)      |
-| `npm run lint` / `typecheck` / `format` | ESLint, TypeScript, Prettier                                               |
-| `npm test`                              | Vitest unit tests (client) + API tests with supertest (server)             |
-| `npm run e2e`                           | Builds and runs the Playwright smoke suite (desktop + mobile, offline API) |
-| `npm run seed -w server`                | Upserts `shared/projects.json` into MongoDB (`-- --prune` removes others)  |
-| `npm run images` / `brand`              | Regenerates the optimised photos / the OG image, icons and LinkedIn banner |
-| `npm run resume`                        | Renders `client/public/Shridhar_Chavan_Resume.pdf` from the resume JSON    |
+| Command                                 | What it does                                                                  |
+| --------------------------------------- | ----------------------------------------------------------------------------- |
+| `npm run dev`                           | Client (Vite) + API (tsx watch) together; Vite proxies `/api`                 |
+| `npm run build`                         | Builds the server, then the client (prerendered HTML, sitemap, robots.txt)    |
+| `npm run preview -w client`             | Serves `client/dist` like the production host (clean URLs, 404, gzip)         |
+| `npm run lint` / `typecheck` / `format` | ESLint, TypeScript, Prettier                                                  |
+| `npm test`                              | Vitest unit tests (client) + API tests with supertest (server)                |
+| `npm run e2e`                           | Builds and runs the Playwright smoke suite (desktop + mobile, offline API)    |
+| `npm run seed -w server`                | Upserts `shared/projects.json` into MongoDB (`-- --prune` removes others)     |
+| `npm run images` / `brand`              | Regenerates the optimised photos / the OG image, icons and LinkedIn banner    |
+| `npm run resume`                        | Renders `client/public/Shridhar_Chavan_Resume.pdf` from `scripts/resume.html` |
 
 ## Environment variables
 

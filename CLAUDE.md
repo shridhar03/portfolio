@@ -33,7 +33,9 @@ only use content from that spec. Unknown project details stay as `TODO`.
 │     └─ index.ts        listen()
 ├─ shared/         projects.json (seeds MongoDB) + profile.json (resume facts for the UI and the chatbot)
 ├─ scripts/        optimize-images.mjs (`npm run images`): assets-raw → client/public/img AVIF/WebP/JPEG;
-│                  brand-assets.mjs (`npm run brand`): og.jpg, app icons, site.webmanifest via Playwright
+│                  brand-assets.mjs (`npm run brand`): og.jpg, app icons, site.webmanifest via Playwright;
+│                  resume-pdf.mjs (`npm run resume`): renders the hand-edited two-page scripts/resume.html
+│                  to client/public/Shridhar_Chavan_Resume.pdf (update it when profile/projects facts change)
 ├─ e2e/            Playwright smoke tests + axe (playwright.config.ts at the root)
 └─ assets-raw/     source photos (profile-suit.png → profile + cutout, speaking.jpg). Optimised copies go to client/public/img in Phase 2
 ```
