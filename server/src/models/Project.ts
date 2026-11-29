@@ -9,11 +9,18 @@ const projectSchema = new Schema(
     status: { type: String, enum: ['shipped', 'in-progress', 'coming-soon'], required: true },
     order: { type: Number, required: true },
     stack: { type: [String], default: [] },
+    year: String,
+    /** Basename of the screenshots in client/public/work (<cover>-640.webp, -1280, -m). */
+    cover: String,
+    highlights: { type: [String], default: undefined },
     caseStudy: {
       type: new Schema({ problem: String, approach: String, outcome: String }, { _id: false }),
       default: null,
     },
-    links: { type: new Schema({ live: String, repo: String }, { _id: false }), default: {} },
+    links: {
+      type: new Schema({ live: String, repo: String, guide: String }, { _id: false }),
+      default: {},
+    },
   },
   { timestamps: true, collection: 'projects' },
 )

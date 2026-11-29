@@ -38,6 +38,8 @@ export function renderResume(p: ProfileData, projects: Project[]) {
       continue
     }
     lines.push(`- ${pr.title} [${pr.status}]: ${pr.summary} Stack: ${pr.stack.join(', ')}.`)
+    const live = pr.links.live && !pr.links.live.startsWith('TODO') ? pr.links.live : undefined
+    if (live) lines.push(`  - live: ${live}`)
     if (pr.caseStudy) {
       for (const [k, v] of Object.entries(pr.caseStudy))
         if (!v.startsWith('TODO')) lines.push(`  - ${k}: ${v}`)

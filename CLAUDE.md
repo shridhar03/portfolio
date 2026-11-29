@@ -203,6 +203,30 @@ Dark-first. `data-theme` on `<html>` is set before paint by an inline script in 
 - **Micro-interactions:** Button lifts 2px with a soft accent shadow and presses down on click; project row
   arrow swaps out diagonally; contact fields get a red focus ring; footer signature rises in on view.
 
+## Walk-in + GitHub Work (v3.4)
+
+- **Welcome to my world** (`sections/WalkIn.tsx`, right after the Hero): the owner's suit walk
+  (`assets-raw/video/walk.mp4`) cut out with rembg into 96 WebP frames with alpha (`public/walk/`,
+  ~0.9 MB, rebuilt by `python3 scripts/walk-sequence.py`). A 320svh section with a sticky,
+  always-dark stage (`data-theme="dark"`): scroll draws the frames on a canvas (`lib/walk.ts`
+  `pickFrame`, loaded only when the stage is 1.5 screens away), the surname rises behind him and the
+  copy lands. The section has `-mb-[100svh]`, so the rest of the home page (one rounded `z-10` panel
+  in `HomePage`) slides up over the pinned stage while it sinks back: the "stacked panels"
+  transition from the owner's reference video. No-JS / reduced motion: the last frame as a still.
+- **Work** (`sections/Projects.tsx`, id stays `projects`): projects with a `cover` are landing-page
+  cards (`WorkCard`) on a curved wall: `[data-hscroll][data-curve]`, each `[data-curve-item]` turns
+  toward the centre as the pinned strip scrolls. The screenshot opens the live site (else the repo)
+  in a new tab; the title/"Case study" opens `/projects/:slug`, whose cover morphs from the card
+  (shared layoutId). Other projects follow as `ProjectCard` rows under "More on GitHub".
+- **Project data** (`shared/projects.json`) now has `year`, `cover` (basename of
+  `public/work/<cover>-640|1280.webp|jpg` and `-m` phone shot), `highlights` (README facts only) and
+  `links.guide`. Facts come from each repo's README/package.json; the MasterNotes app repo is private,
+  so only its live URL and the public guide repo are linked. Screenshots were taken with Playwright
+  from local builds of each repo (github.io was not reachable from the build sandbox).
+- **Skills:** `lib/liveStack.ts` counts the stack of every live project ("Used in my live projects");
+  `profile.skillGroups` gained "Creative web & 3D", and `content/tech.ts` gained Next.js, three.js,
+  GSAP, Vite and Supabase.
+
 ## Conventions
 
 - TypeScript strict everywhere. Import client code via `@/…`. Server imports use `.js` suffixes (nodenext ESM).
