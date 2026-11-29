@@ -27,10 +27,11 @@ export function HomePage() {
         path="/"
         jsonLd={personJsonLd(profile)}
       />
-      <Hero />
+      {/* The site opens on the walk; the hero and everything after it are one panel that slides
+          up over the pinned stage. */}
       <WalkIn />
-      {/* Everything after the walk is one panel that slides up over the pinned stage. */}
-      <div className="relative z-10 rounded-t-[2rem] bg-bg pt-8 shadow-[0_-40px_80px_-30px_rgb(0_0_0/0.7)] sm:rounded-t-[3rem] sm:pt-12">
+      <div className="relative z-10 rounded-t-[2rem] bg-bg shadow-[0_-40px_80px_-30px_rgb(0_0_0/0.7)] sm:rounded-t-[3rem]">
+        <Hero />
         <TechMarquee />
         <About />
         <Skills />

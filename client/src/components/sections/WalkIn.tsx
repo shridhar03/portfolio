@@ -113,7 +113,7 @@ export function WalkIn() {
           { autoAlpha: 1, scale: 1.2, duration: 0.05, yoyo: true, repeat: 1 },
           0.39,
         )
-        .from('[data-walk-eyebrow]', { autoAlpha: 0, y: DIST.md, duration: 0.08 }, 0.02)
+        .to('[data-walk-cue]', { autoAlpha: 0, y: DIST.sm, duration: 0.05 }, 0)
         .from(
           '[data-walk-char]',
           { yPercent: 108, duration: 0.2, stagger: 0.02, ease: 'power2.out' },
@@ -127,7 +127,7 @@ export function WalkIn() {
         )
         .to(
           '[data-walk-stage]',
-          { scale: 0.86, yPercent: -4, autoAlpha: 0.3, duration: 0.45 },
+          { scale: 0.86, yPercent: -4, autoAlpha: 0, duration: 0.45 },
           0.55,
         )
 
@@ -171,6 +171,16 @@ export function WalkIn() {
             </span>
           </p>
 
+          {/* The site opens here: a scroll cue until the walk starts (decorative). */}
+          <p
+            data-walk-cue
+            aria-hidden
+            className="absolute inset-x-0 bottom-6 z-10 flex flex-col items-center gap-2 font-mono text-[0.7rem] tracking-[0.3em] text-muted uppercase"
+          >
+            Scroll
+            <span className="h-10 w-px animate-pulse bg-gradient-to-b from-accent to-transparent" />
+          </p>
+
           {/* The surname, huge, behind him. Decorative: the heading above names the section. */}
           <p
             aria-hidden
@@ -189,6 +199,7 @@ export function WalkIn() {
             <div data-walk-real className="absolute inset-0 flex items-end justify-center">
               <Picture
                 name="cutout"
+                priority
                 widths={[320, 480, 645]}
                 sizes="(min-width: 768px) 28rem, 60vw"
                 alt={`${profile.shortName} in a black suit and tie`}

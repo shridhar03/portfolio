@@ -205,7 +205,9 @@ Dark-first. `data-theme` on `<html>` is set before paint by an inline script in 
 
 ## Walk-in + GitHub Work (v3.4)
 
-- **Welcome to my world** (`sections/WalkIn.tsx`, right after the Hero): the suit walk
+- **Welcome to my world** (`sections/WalkIn.tsx`, the first thing on the home page; the Hero and
+  everything after it are one rounded panel that slides up over it, and the hero portrait rises into
+  place as it does, a match cut from the walk's final photo): the suit walk
   (`assets-raw/video/walk.mp4`) cut out with rembg into 96 WebP frames with alpha (`public/walk/`,
   ~0.8 MB, rebuilt by `python3 scripts/walk-sequence.py`). **The clip is AI-generated and its face
   drifts from the owner's real face** (he flagged it), so the frames are baked as a dark silhouette
@@ -213,8 +215,7 @@ Dark-first. `data-theme` on `<html>` is set before paint by an inline script in 
   show the clip's face. A 320svh section with a sticky,
   always-dark stage (`data-theme="dark"`): scroll draws the frames on a canvas (`lib/walk.ts`
   `pickFrame`, loaded only when the stage is 1.5 screens away), the surname rises behind him and the
-  copy lands. The section has `-mb-[100svh]`, so the rest of the home page (one rounded `z-10` panel
-  in `HomePage`) slides up over the pinned stage while it sinks back: the "stacked panels"
+  copy lands. The section has `-mb-[100svh]`, so that panel (`z-10` in `HomePage`) slides up over the pinned stage while it sinks back: the "stacked panels"
   transition from the owner's reference video. No-JS / reduced motion: the real photo.
 - **Work** (`sections/Projects.tsx`, id stays `projects`): projects with a `cover` are landing-page
   cards (`WorkCard`) on a curved wall: `[data-hscroll][data-curve]`, each `[data-curve-item]` turns
