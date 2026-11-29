@@ -10,10 +10,20 @@ export const ProjectSchema = z.object({
   status: z.enum(['shipped', 'in-progress', 'coming-soon']),
   order: z.number(),
   stack: z.array(z.string()),
+  year: z.string().optional(),
+  cover: z
+    .string()
+    .regex(/^[a-z0-9-]+$/)
+    .optional(),
+  highlights: z.array(z.string()).optional(),
   caseStudy: z
     .object({ problem: z.string(), approach: z.string(), outcome: z.string() })
     .nullable(),
-  links: z.object({ live: z.string().optional(), repo: z.string().optional() }),
+  links: z.object({
+    live: z.string().optional(),
+    repo: z.string().optional(),
+    guide: z.string().optional(),
+  }),
 })
 export type Project = z.infer<typeof ProjectSchema>
 

@@ -1,33 +1,96 @@
 [
   {
-    "slug": "optimal-solutionizer",
-    "title": "Optimal Solutionizer",
-    "summary": "A mathematical calculator that finds optimal solutions to complex problems.",
-    "category": "Web app",
+    "slug": "rajeshahi-vivah",
+    "title": "Rajeshahi Vivah",
+    "summary": "A cinematic, scroll-driven 3D wedding invitation for a royal Maratha wedding, in Marathi, English and Hindi.",
+    "category": "3D web experience",
     "status": "shipped",
     "order": 1,
-    "stack": ["JavaScript", "CSS", "Node.js", "Git", "Vercel"],
+    "year": "2026",
+    "cover": "rajeshahi-vivah",
+    "stack": [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "React Three Fiber",
+      "three.js",
+      "GLSL",
+      "GSAP",
+      "Lenis",
+      "Framer Motion",
+      "Supabase",
+      "next-intl"
+    ],
+    "highlights": [
+      "Scroll-driven 3D scenes built with React Three Fiber and custom GLSL shaders",
+      "Three languages (Marathi, English, Hindi) with next-intl, and personalised invitations by URL",
+      "Quality tiers with a 2D fallback for devices without WebGL",
+      "RSVPs saved to Supabase with row-level security; demo mode when no keys are set",
+      "Static export deployed to GitHub Pages by a GitHub Actions workflow"
+    ],
     "caseStudy": {
-      "problem": "Solving complex optimisation problems by hand is slow and error-prone.",
-      "approach": "A JavaScript and CSS frontend talks to a Node.js backend that computes the optimal solution. Versioned with Git and deployed on Vercel.",
-      "outcome": "TODO: add what the project achieved (users, problem types supported, etc.)."
+      "problem": "A printed card can't carry the scale of a royal Maratha wedding, and guests read Marathi, English and Hindi.",
+      "approach": "A Next.js 15 static export with React Three Fiber scenes, custom GLSL, GSAP and Lenis for the scroll choreography, next-intl for three languages, and Supabase for RSVPs. All names, dates and venues live in one config file.",
+      "outcome": "Live on GitHub Pages: one link guests open on their phones, with personalised greetings and a working RSVP."
     },
-    "links": { "live": "TODO", "repo": "TODO" }
+    "links": {
+      "live": "https://shridhar03.github.io/rajeshahi-vivah-invite/",
+      "repo": "https://github.com/shridhar03/rajeshahi-vivah-invite"
+    }
   },
   {
-    "slug": "online-shopping-system",
-    "title": "Online Shopping System",
-    "summary": "An interactive e-commerce application.",
-    "category": "Web app",
+    "slug": "hotel-godavari",
+    "title": "Hotel Godavari",
+    "summary": "An immersive three.js website for a pure-vegetarian hotel and restaurant inspired by the Godavari river.",
+    "category": "3D website",
     "status": "shipped",
     "order": 2,
-    "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+    "year": "2026",
+    "cover": "hotel-godavari",
+    "stack": ["three.js", "GLSL", "JavaScript", "Vite", "GSAP", "Lenis", "Tailwind CSS"],
+    "highlights": [
+      "Shader water with waves, fresnel and sky reflection, plus floating diyas and GPU fireflies",
+      "The river camera travels downstream as you scroll through the story",
+      "A 3D lazy-susan of signature dishes and orbitable 3D room dioramas",
+      "Menu with live search and GSAP Flip filter animations",
+      "English, Marathi and Hindi, light and dark themes, and a static fallback without WebGL"
+    ],
     "caseStudy": {
-      "problem": "Shoppers need a simple, interactive way to browse products and place orders online.",
-      "approach": "An HTML, CSS and JavaScript frontend on top of a PHP backend, with product and order data stored in MySQL.",
-      "outcome": "TODO: add features and results (cart, checkout, admin panel, etc.)."
+      "problem": "Restaurant sites usually look the same; this one had to feel like an evening on the banks of the Godavari.",
+      "approach": "Vite and vanilla JavaScript modules, three.js scenes with hand-written GLSL shaders, GSAP ScrollTrigger and Flip for motion, Lenis for smooth scroll and Tailwind for layout. Menu, rooms and gallery content load from editable JSON files.",
+      "outcome": "Live on GitHub Pages, with a lighter static version for devices that can't run WebGL."
     },
-    "links": { "live": "TODO", "repo": "TODO" }
+    "links": {
+      "live": "https://shridhar03.github.io/hotel-godavari-pure-veg/",
+      "repo": "https://github.com/shridhar03/hotel-godavari-pure-veg"
+    }
+  },
+  {
+    "slug": "masternotes-ugc-net",
+    "title": "MasterNotes UGC NET",
+    "summary": "An exam-prep web app for UGC NET Paper 1 and CS Paper 2, with a step-by-step guide site.",
+    "category": "Web app",
+    "status": "shipped",
+    "order": 3,
+    "year": "2026",
+    "cover": "masternotes-ugc-net",
+    "stack": ["TypeScript", "Vercel", "Vite", "JavaScript", "Tailwind CSS", "Playwright"],
+    "highlights": [
+      "Unit-wise notes, unit tests and full mock tests for UGC NET Paper 1 and CS Paper 2",
+      "Free tests with no sign-up, answer explanations and a results view",
+      "A separate how-to guide site (Vite, vanilla JS, Tailwind) on GitHub Pages",
+      "Guide screenshots captured from the live app with Playwright"
+    ],
+    "caseStudy": {
+      "problem": "UGC NET candidates need short notes and exam-pattern practice in one place.",
+      "approach": "The main app is written in TypeScript and deployed on Vercel. A companion guide, built with Vite, vanilla JavaScript and Tailwind, walks new users through tests, notes and plans with real screenshots.",
+      "outcome": "Both are live: the app on Vercel and the guide on GitHub Pages."
+    },
+    "links": {
+      "live": "https://ugc-net-master-notes.vercel.app/",
+      "repo": "https://github.com/shridhar03/ugc-net-mentor-guide",
+      "guide": "https://shridhar03.github.io/ugc-net-mentor-guide/"
+    }
   },
   {
     "slug": "this-portfolio",
@@ -35,14 +98,164 @@
     "summary": "A MERN portfolio with an AI chatbot and NLP, built to prove the stack rather than just list it.",
     "category": "Case study",
     "status": "in-progress",
-    "order": 3,
+    "order": 4,
+    "year": "2026",
+    "cover": "this-portfolio",
     "stack": ["React 19", "TypeScript", "Tailwind v4", "Express", "MongoDB", "Claude API", "NLP"],
+    "highlights": [
+      "Prerendered React 19 pages that hydrate after the hero image paints",
+      "GSAP scroll choreography, Lenis smooth scroll and a React Three Fiber particle field",
+      "An \"Ask Shridhar\" chatbot that streams answers from an LLM using resume context",
+      "Express API with Zod validation, MongoDB, and NLP intent detection and sentiment tagging"
+    ],
     "caseStudy": {
       "problem": "A list of skills on a CV doesn't show what a developer can actually build.",
       "approach": "A React 19 + Vite frontend with scroll-driven animation, an Express + MongoDB API, an \"Ask Shridhar\" chatbot that streams answers from an LLM using resume context, and lightweight NLP for intent detection and sentiment tagging.",
       "outcome": "Built in phases with AI-assisted vibe coding in Claude Code."
     },
-    "links": { "live": "TODO", "repo": "TODO" }
+    "links": {
+      "live": "https://shridhar03.github.io/portfolio/",
+      "repo": "https://github.com/shridhar03/portfolio"
+    }
+  },
+  {
+    "slug": "ram-mandir-invite",
+    "title": "Ram Mandir Invite",
+    "summary": "A single-page wedding invitation with a temple entry, scroll animation and an original bhajan.",
+    "category": "Animated website",
+    "status": "shipped",
+    "order": 5,
+    "year": "2026",
+    "cover": "ram-mandir-invite",
+    "stack": ["HTML", "CSS", "JavaScript", "GSAP", "ScrollTrigger"],
+    "highlights": [
+      "GSAP ScrollTrigger scenes from the temple entry to the events",
+      "Names, dates, events, venue and photos all set from one config file",
+      "Entry photo turned black and white automatically",
+      "RSVP straight to WhatsApp; works offline apart from fonts and the map"
+    ],
+    "caseStudy": {
+      "problem": "Families want a beautiful invitation they can edit themselves, without a server.",
+      "approach": "Plain HTML, CSS and JavaScript with GSAP ScrollTrigger. Every name, date, photo and the music track is set in js/config.js.",
+      "outcome": "Live on GitHub Pages and reusable for any wedding by editing one file."
+    },
+    "links": {
+      "live": "https://shridhar03.github.io/ram-mandir-invite/",
+      "repo": "https://github.com/shridhar03/ram-mandir-invite"
+    }
+  },
+  {
+    "slug": "sanjana-shubham-wedding",
+    "title": "Royal Gateway Invite",
+    "summary": "A royal-gateway wedding invitation for Sanjana and Shubham: tap to open the gate, then scroll through the celebration.",
+    "category": "Animated website",
+    "status": "shipped",
+    "order": 6,
+    "year": "2026",
+    "cover": "sanjana-shubham-wedding",
+    "stack": ["HTML", "CSS", "JavaScript", "Canvas"],
+    "highlights": [
+      "Tap-to-open royal gate intro",
+      "Falling rose petals drawn on a canvas",
+      "Countdown, gallery, events, venue and RSVP sections with 3D reveal headings",
+      "Scroll progress bar and reveal-on-scroll with IntersectionObserver"
+    ],
+    "caseStudy": {
+      "problem": "The couple wanted an invitation that feels like walking through a palace gate.",
+      "approach": "Hand-written HTML, CSS and JavaScript: a canvas petal animation, IntersectionObserver reveals and CSS 3D headings, with no framework and no build step.",
+      "outcome": "Live on GitHub Pages."
+    },
+    "links": {
+      "live": "https://shridhar03.github.io/sanjana-shubham-wedding/",
+      "repo": "https://github.com/shridhar03/sanjana-shubham-wedding"
+    }
+  },
+  {
+    "slug": "wedding-invite-3d",
+    "title": "Blow-the-Glitter Invite",
+    "summary": "A 3D-animated wedding invitation that guests open by blowing on their phone's microphone.",
+    "category": "Interactive website",
+    "status": "shipped",
+    "order": 7,
+    "year": "2026",
+    "cover": "wedding-invite-3d",
+    "stack": ["HTML", "CSS", "JavaScript", "Web Audio API", "SVG"],
+    "highlights": [
+      "Blow on the microphone (or swipe) to clear a layer of red glitter",
+      "Curtains open on a dark stage with a spotlight and the couple waltzing",
+      "A letter rises out of a lace envelope as you scroll",
+      "A desk calendar flips to the wedding day, with Add to calendar",
+      "RSVP form that sends the reply to WhatsApp"
+    ],
+    "caseStudy": {
+      "problem": "Most e-invites are a static image. This one asks the guest to take part.",
+      "approach": "Plain HTML, CSS and JavaScript with no build step. The Web Audio API listens to the microphone for the blow gesture, with a swipe fallback. Every detail lives in config.js.",
+      "outcome": "Live on GitHub Pages."
+    },
+    "links": {
+      "live": "https://shridhar03.github.io/wedding-invite/",
+      "repo": "https://github.com/shridhar03/wedding-invite"
+    }
+  },
+  {
+    "slug": "solana-trading-bot",
+    "title": "Solana Trading Bot",
+    "summary": "A command-driven interface for a Solana trading bot, backed by an Express and MySQL API.",
+    "category": "Full stack",
+    "status": "shipped",
+    "order": 8,
+    "year": "2024",
+    "stack": ["JavaScript", "HTML", "CSS", "Node.js", "Express", "MySQL"],
+    "highlights": [
+      "Chat-style command console in the browser",
+      "Express server with a MySQL connection layer for bot status",
+      "Environment variables kept out of the code with dotenv"
+    ],
+    "caseStudy": {
+      "problem": "A trading bot needs a simple way to send commands and check its status.",
+      "approach": "A browser console posts commands to an Express server, which reads and writes bot state in MySQL.",
+      "outcome": "Source on GitHub."
+    },
+    "links": {
+      "repo": "https://github.com/shridhar03/Hero-salona-trading-bot"
+    }
+  },
+  {
+    "slug": "optimal-solutionizer",
+    "title": "Optimal Solutionizer",
+    "summary": "A mathematical calculator that finds optimal solutions to complex problems.",
+    "category": "Web app",
+    "status": "shipped",
+    "order": 9,
+    "year": "2023",
+    "stack": ["Next.js", "React", "JavaScript", "Sass", "Math.js", "Firebase"],
+    "caseStudy": {
+      "problem": "Solving complex optimisation problems by hand is slow and error-prone.",
+      "approach": "A Next.js and React frontend styled with Sass uses Math.js, Nerdamer and Algebra.js for the numerical methods, with Firebase for the backend.",
+      "outcome": "TODO: add what the project achieved (users, problem types supported, etc.)."
+    },
+    "links": {
+      "live": "TODO",
+      "repo": "https://github.com/shridhar03/solution"
+    }
+  },
+  {
+    "slug": "online-shopping-system",
+    "title": "Online Shopping System",
+    "summary": "An interactive e-commerce application.",
+    "category": "Web app",
+    "status": "shipped",
+    "order": 10,
+    "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+    "caseStudy": {
+      "problem": "Shoppers need a simple, interactive way to browse products and place orders online.",
+      "approach": "An HTML, CSS and JavaScript frontend on top of a PHP backend, with product and order data stored in MySQL.",
+      "outcome": "TODO: add features and results (cart, checkout, admin panel, etc.)."
+    },
+    "links": {
+      "live": "TODO",
+      "repo": "TODO"
+    }
   },
   {
     "slug": "ai-ml-project",
@@ -50,7 +263,7 @@
     "summary": "TODO: coming soon.",
     "category": "AI/ML",
     "status": "coming-soon",
-    "order": 4,
+    "order": 11,
     "stack": [],
     "caseStudy": null,
     "links": {}
@@ -61,7 +274,7 @@
     "summary": "TODO: coming soon.",
     "category": "NLP",
     "status": "coming-soon",
-    "order": 5,
+    "order": 12,
     "stack": [],
     "caseStudy": null,
     "links": {}

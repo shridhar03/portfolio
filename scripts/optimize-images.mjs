@@ -8,16 +8,16 @@ const root = path.resolve(import.meta.dirname, '..')
 const outDir = path.join(root, 'client/public/img')
 
 const jobs = [
-  // Hero portrait, cropped to 4:5 around the upper body.
+  // Upper-body portrait (chat avatar, JSON-LD image): the suit photo cropped to 4:5.
   {
-    src: 'profile-hills.jpg',
+    src: 'profile-suit.png',
     name: 'profile',
-    crop: { left: 0, top: 180, width: 720, height: 900 },
+    crop: { left: 0, top: 0, width: 969, height: 1211 },
     widths: [360, 540, 720],
   },
   { src: 'speaking.jpg', name: 'speaking', widths: [480, 800, 1179] },
-  // v3 hero: the same portrait with the background removed (rembg, u2net_human_seg), so it can
-  // stand in front of the giant name. Transparent, so the fallback is PNG, not JPEG.
+  // Hero + walk reveal: the suit photo (assets-raw/profile-suit.png) with the background removed
+  // (rembg, u2net_human_seg), so it can stand in front of the giant name. Transparent, so the fallback is PNG, not JPEG.
   { src: 'profile-cutout.png', name: 'cutout', widths: [320, 480, 645], alpha: true },
 ]
 

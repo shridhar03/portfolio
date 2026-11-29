@@ -25,8 +25,11 @@ import {
 import { useChat } from '@/providers/chat-context'
 import { useIntro } from '@/providers/intro-context'
 import { asset } from '@/lib/base'
+import { withArticle } from '@/lib/article'
 
 const MEGA = 'SHRIDHAR'
+/** "I'm a MERN Developer", "I'm an Assistant Professor"… */
+const roles = profile.roles.map(withArticle)
 
 export function Hero() {
   const root = useRef<HTMLElement>(null)
@@ -78,6 +81,23 @@ export function Hero() {
           0.55,
         )
         .from('[data-scroll-cue]', { autoAlpha: 0, y: -DIST.sm, duration: DUR.reveal }, 1.2)
+      // Match cut from the walk: while this panel slides up over the walk stage, the portrait
+      // (the same photo the walk ends on) rises and settles into its place.
+      gsap.fromTo(
+        '[data-hero-stage]',
+        { yPercent: 14, scale: 0.92 },
+        {
+          yPercent: 0,
+          scale: 1,
+          ease: GSAP_EASE.scrub,
+          scrollTrigger: {
+            trigger: root.current,
+            start: 'top bottom',
+            end: 'top top',
+            scrub: true,
+          },
+        },
+      )
       // Multi-layer depth while scrolling out: each layer moves at its own rate
       // (glow slowest, then ridge, name, portrait). Phones get half the travel.
       const k = window.matchMedia(MOBILE).matches ? 0.5 : 1
@@ -100,7 +120,11 @@ export function Hero() {
   }, [introDone])
 
   return (
-    <section ref={root} aria-labelledby="hero-title" className="relative isolate overflow-hidden">
+    <section
+      ref={root}
+      aria-labelledby="hero-title"
+      className="relative isolate overflow-hidden rounded-t-[2rem] sm:rounded-t-[3rem]"
+    >
       {/* Optional looping background clip. Nothing until a clip is added. */}
       <AmbientVideo clip={media.heroLoop} className="absolute inset-0 -z-20 size-full opacity-20" />
       {/* Stage light: a slowly breathing red glow behind the portrait (ambient, CSS only). */}
@@ -150,8 +174,8 @@ export function Hero() {
             className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-heading text-lg font-semibold text-muted"
             data-hero-fade
           >
-            <span>I&apos;m a</span>
-            <RoleRotator roles={profile.roles} />
+            <span>I&apos;m</span>
+            <RoleRotator roles={roles} />
           </p>
           <p className="mt-5 max-w-md text-muted" data-hero-fade>
             I studied Economics, then computers. Now I build web apps with MongoDB, Express, React
@@ -176,7 +200,10 @@ export function Hero() {
         </div>
 
         {/* Stage: the cut-out portrait (first on phones, centre column on desktop) */}
-        <div className="relative z-10 order-first mx-auto w-full max-w-[16rem] sm:max-w-[20rem] lg:order-none lg:max-w-none">
+        <div
+          data-hero-stage
+          className="relative z-10 order-first mx-auto w-full max-w-[16rem] sm:max-w-[20rem] lg:order-none lg:max-w-none"
+        >
           <div data-depth="-0.06">
             <div data-hero-photo className="relative">
               <Picture
@@ -184,9 +211,9 @@ export function Hero() {
                 widths={[320, 480, 645]}
                 sizes="(min-width: 1024px) 25rem, (min-width: 640px) 20rem, 16rem"
                 width={645}
-                height={1010}
+                height={1184}
                 priority
-                alt="Shridhar Chavan smiling, hands in the pockets of a navy jacket"
+                alt="Shridhar Chavan in a black suit and tie, walking and looking to the side"
                 className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_72%,transparent)]"
               />
             </div>

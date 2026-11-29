@@ -14,6 +14,7 @@ import { Skills } from '@/components/sections/Skills'
 import { TechMarquee } from '@/components/sections/TechMarquee'
 import { useScrollAnimations } from '@/hooks/useScrollAnimations'
 import { Manifesto } from '@/components/sections/Manifesto'
+import { WalkIn } from '@/components/sections/WalkIn'
 
 export function HomePage() {
   const root = useRef<HTMLDivElement>(null)
@@ -26,17 +27,22 @@ export function HomePage() {
         path="/"
         jsonLd={personJsonLd(profile)}
       />
-      <Hero />
-      <TechMarquee />
-      <About />
-      <Skills />
-      <Experience />
-      <Manifesto />
-      <Projects />
-      <Education />
-      <Certifications />
-      <Leadership />
-      <Contact />
+      {/* The site opens on the walk; the hero and everything after it are one panel that slides
+          up over the pinned stage. */}
+      <WalkIn />
+      <div className="relative z-10 rounded-t-[2rem] bg-bg shadow-[0_-40px_80px_-30px_rgb(0_0_0/0.7)] sm:rounded-t-[3rem]">
+        <Hero />
+        <TechMarquee />
+        <About />
+        <Skills />
+        <Experience />
+        <Manifesto />
+        <Projects />
+        <Education />
+        <Certifications />
+        <Leadership />
+        <Contact />
+      </div>
     </div>
   )
 }

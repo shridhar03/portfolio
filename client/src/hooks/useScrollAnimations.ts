@@ -21,6 +21,7 @@ import {
  *  - [data-timeline]         education timeline: [data-timeline-line] draws, [data-timeline-node] pops
  *  - [data-pin="experience"] pinned story on desktop; [data-step] items light up in turn
  *  - [data-hscroll]          pinned horizontal strip on desktop; [data-hscroll-track] is the scroll viewport, its first child moves
+ *    + [data-curve]          …and its [data-curve-item] children bend round like a curved wall (Work)
  *  - [data-tilt]             heading tilted back in 3D that stands upright as it scrolls in (stays readable)
  *  - [data-draw="scroll"]    hand-drawn SVG mark that draws its strokes when it enters
  *  - [data-odometer]         digits ([data-odo-digit]) roll up from 0 to their value
@@ -244,9 +245,31 @@ export function useScrollAnimations(root: RefObject<HTMLElement | null>, deps: u
           const distance = () => Math.max(0, track.scrollWidth - viewport.clientWidth)
           if (distance() < 8) return
           gsap.set(viewport, { overflow: 'visible' }) // reverted with the matchMedia context
+          // [data-curve]: cards bend round like a curved wall. Each [data-curve-item] turns toward
+          // the centre and shrinks a little with its distance from it (from the track's box + the card's
+          // layout offset, so the card's own transform never feeds back into the maths).
+          const items = sec.hasAttribute('data-curve')
+            ? gsap.utils.toArray<HTMLElement>('[data-curve-item]', track)
+            : []
+          const curve = () => {
+            if (!items.length) return
+            const mid = window.innerWidth / 2
+            const left = track.getBoundingClientRect().left - track.offsetLeft
+            for (const it of items) {
+              const c = left + it.offsetLeft + it.offsetWidth / 2
+              const d = gsap.utils.clamp(-1.5, 1.5, (c - mid) / mid)
+              gsap.set(it, {
+                transformPerspective: 1400,
+                rotateY: -d * 16,
+                scale: 1 - Math.min(Math.abs(d), 1) * 0.1,
+              })
+            }
+          }
+          curve()
           gsap.to(track, {
             x: () => -distance(),
             ease: 'none',
+            onUpdate: curve,
             scrollTrigger: {
               trigger: sec,
               start: 'center center',
@@ -254,6 +277,7 @@ export function useScrollAnimations(root: RefObject<HTMLElement | null>, deps: u
               pin: true,
               scrub: 0.5,
               invalidateOnRefresh: true,
+              onRefresh: curve,
             },
           })
         })

@@ -104,7 +104,14 @@
     "name": "Shridhar Sudam Chavan",
     "shortName": "Shridhar Chavan",
     "tagline": "MERN Developer · AI/ML & NLP Enthusiast · Vibe Coder",
-    "roles": ["MERN Developer", "AI/ML Explorer", "NLP Builder", "Vibe Coder"],
+    "roles": [
+      "MERN Developer",
+      "Assistant Professor",
+      "Freelancer",
+      "AI/ML Explorer",
+      "NLP Builder",
+      "Vibe Coder"
+    ],
     "location": "Satara, Maharashtra, India",
     "email": "shridharchavan03@gmail.com",
     "linkedin": "https://www.linkedin.com/in/shridhar-chavan/",
@@ -178,19 +185,39 @@
       "span": "normal"
     },
     {
+      "title": "Creative web & 3D",
+      "items": [
+        "three.js",
+        "React Three Fiber",
+        "GLSL shaders",
+        "GSAP + ScrollTrigger",
+        "Lenis",
+        "Framer Motion",
+        "Web Audio API"
+      ],
+      "span": "wide"
+    },
+    {
       "title": "Web",
-      "items": ["HTML", "CSS", "Bootstrap", "Tailwind"],
+      "items": ["HTML", "CSS", "Tailwind", "Bootstrap", "Next.js", "Vite"],
       "span": "normal"
     },
     {
       "title": "Data & Cloud",
-      "items": ["MySQL", "MongoDB", "Google Cloud"],
-      "span": "normal"
+      "items": ["MySQL", "MongoDB", "Supabase", "Firebase", "Google Cloud"],
+      "span": "wide"
     },
     {
       "title": "Workflow",
-      "items": ["Git", "Vercel", "Vibe Coding with Claude Code"],
-      "span": "normal"
+      "items": [
+        "Git",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Vercel",
+        "Playwright",
+        "Vibe Coding with Claude Code"
+      ],
+      "span": "wide"
     }
   ]
 }
