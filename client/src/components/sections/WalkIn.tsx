@@ -2,7 +2,7 @@ import { ArrowDown } from 'lucide-react'
 import { useRef } from 'react'
 import { profile } from '@/content/profile'
 import { useIsoLayoutEffect } from '@/hooks/useIsomorphicLayoutEffect'
-import { asset } from '@/lib/base'
+import { Picture } from '@/components/Picture'
 import { DIST, GSAP_EASE, gsap, MOTION_OK } from '@/lib/motion'
 import { walkFrameUrl, WALK_FRAMES, pickFrame } from '@/lib/walk'
 
@@ -10,11 +10,13 @@ import { walkFrameUrl, WALK_FRAMES, pickFrame } from '@/lib/walk'
 const BACKDROP = profile.name.split(' ').at(-1)!.toUpperCase()
 
 /**
- * "Welcome to my world": Shridhar walks toward the camera down the MCA corridor, cut out of the
- * original clip (assets-raw/video/walk.mp4) as a 96-frame WebP sequence with alpha. Scroll drives the
+ * "Welcome to my world": a dark, red-rim-lit silhouette walks toward the camera, then the lights come
+ * up on Shridhar's real photo. The walk comes from an AI-generated clip (assets-raw/video/walk.mp4)
+ * whose face drifts from his, so its frames are baked as silhouettes (no face shown) and the reveal
+ * is always a real photo. 96-frame WebP sequence with alpha. Scroll drives the
  * walk on a canvas (the same frame on every browser, no video seeking), the surname rises behind
  * him, and the next section slides up over the stage while it sinks back (sticky + negative margin,
- * so the overlap also works without JS). Reduced motion and no-JS get the last frame as a still.
+ * so the overlap also works without JS). Reduced motion and no-JS get the real photo.
  * The stage is always dark (data-theme="dark"), like a cinema.
  */
 export function WalkIn() {
@@ -58,10 +60,8 @@ export function WalkIn() {
             img.onload = () => {
               active--
               frames[i] = img
-              if (i === 0) {
-                gsap.set(cv, { autoAlpha: 1 })
-                gsap.set('[data-walk-still]', { autoAlpha: 0 })
-              }
+              // Show the canvas once the first frame is in, unless the reveal has already passed.
+              if (i === 0 && tl.progress() < 0.4) gsap.set(cv, { autoAlpha: 1 })
               draw()
               pump()
             }
@@ -99,6 +99,20 @@ export function WalkIn() {
         },
         0,
       )
+        // The silhouette arrives and the lights come up: the real photo replaces it.
+        .fromTo(
+          '[data-walk-real]',
+          { autoAlpha: 0, scale: 0.94, yPercent: 4 },
+          { autoAlpha: 1, scale: 1, yPercent: 0, duration: 0.1, ease: 'power2.out' },
+          0.4,
+        )
+        .to(cv, { autoAlpha: 0, scale: 1.04, duration: 0.08 }, 0.42)
+        .fromTo(
+          '[data-walk-flash]',
+          { autoAlpha: 0, scale: 0.4 },
+          { autoAlpha: 1, scale: 1.2, duration: 0.05, yoyo: true, repeat: 1 },
+          0.39,
+        )
         .from('[data-walk-eyebrow]', { autoAlpha: 0, y: DIST.md, duration: 0.08 }, 0.02)
         .from(
           '[data-walk-char]',
@@ -171,18 +185,23 @@ export function WalkIn() {
 
           {/* The walk. The still (last frame) is what no-JS and reduced motion see. */}
           <div className="absolute bottom-0 left-1/2 aspect-square h-[min(78svh,150vw)] -translate-x-1/2">
-            <picture data-walk-still>
-              <source type="image/webp" srcSet={asset('/walk/poster.webp')} />
-              <img
-                src={asset('/walk/poster.png')}
-                alt={`${profile.shortName} in a black suit, walking down the MCA department corridor`}
-                width={640}
-                height={640}
-                loading="lazy"
-                decoding="async"
-                className="size-full object-contain"
+            {/* The reveal: Shridhar's real photo. It is what no-JS and reduced motion see. */}
+            <div data-walk-real className="absolute inset-0 flex items-end justify-center">
+              <Picture
+                name="cutout"
+                widths={[320, 480, 645]}
+                sizes="(min-width: 768px) 28rem, 60vw"
+                alt={`${profile.shortName}, smiling, in a navy jacket`}
+                width={645}
+                height={1010}
+                className="h-full w-auto object-contain"
               />
-            </picture>
+            </div>
+            <div
+              data-walk-flash
+              className="pointer-events-none invisible absolute inset-x-0 bottom-[20%] mx-auto aspect-square w-3/4 rounded-full bg-[radial-gradient(closest-side,color-mix(in_oklab,var(--color-accent)_70%,transparent),transparent)] opacity-0"
+              aria-hidden
+            />
             <canvas
               ref={canvas}
               width={640}

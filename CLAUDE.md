@@ -205,14 +205,17 @@ Dark-first. `data-theme` on `<html>` is set before paint by an inline script in 
 
 ## Walk-in + GitHub Work (v3.4)
 
-- **Welcome to my world** (`sections/WalkIn.tsx`, right after the Hero): the owner's suit walk
+- **Welcome to my world** (`sections/WalkIn.tsx`, right after the Hero): the suit walk
   (`assets-raw/video/walk.mp4`) cut out with rembg into 96 WebP frames with alpha (`public/walk/`,
-  ~0.9 MB, rebuilt by `python3 scripts/walk-sequence.py`). A 320svh section with a sticky,
+  ~0.8 MB, rebuilt by `python3 scripts/walk-sequence.py`). **The clip is AI-generated and its face
+  drifts from the owner's real face** (he flagged it), so the frames are baked as a dark silhouette
+  with a red rim light and the walk ends by cross-fading to a real photo (`[data-walk-real]`). Never
+  show the clip's face. A 320svh section with a sticky,
   always-dark stage (`data-theme="dark"`): scroll draws the frames on a canvas (`lib/walk.ts`
   `pickFrame`, loaded only when the stage is 1.5 screens away), the surname rises behind him and the
   copy lands. The section has `-mb-[100svh]`, so the rest of the home page (one rounded `z-10` panel
   in `HomePage`) slides up over the pinned stage while it sinks back: the "stacked panels"
-  transition from the owner's reference video. No-JS / reduced motion: the last frame as a still.
+  transition from the owner's reference video. No-JS / reduced motion: the real photo.
 - **Work** (`sections/Projects.tsx`, id stays `projects`): projects with a `cover` are landing-page
   cards (`WorkCard`) on a curved wall: `[data-hscroll][data-curve]`, each `[data-curve-item]` turns
   toward the centre as the pinned strip scrolls. The screenshot opens the live site (else the repo)
