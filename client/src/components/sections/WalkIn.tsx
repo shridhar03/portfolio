@@ -191,10 +191,10 @@ export function WalkIn() {
                 name="cutout"
                 widths={[320, 480, 645]}
                 sizes="(min-width: 768px) 28rem, 60vw"
-                alt={`${profile.shortName}, smiling, in a navy jacket`}
+                alt={`${profile.shortName} in a black suit and tie`}
                 width={645}
-                height={1010}
-                className="h-full w-auto object-contain"
+                height={1184}
+                className="h-[88%] w-auto object-contain"
               />
             </div>
             <div

@@ -16,8 +16,8 @@ const jobs = [
     widths: [360, 540, 720],
   },
   { src: 'speaking.jpg', name: 'speaking', widths: [480, 800, 1179] },
-  // v3 hero: the same portrait with the background removed (rembg, u2net_human_seg), so it can
-  // stand in front of the giant name. Transparent, so the fallback is PNG, not JPEG.
+  // Hero + walk reveal: the suit photo (assets-raw/profile-suit.png) with the background removed
+  // (rembg, u2net_human_seg), so it can stand in front of the giant name. Transparent, so the fallback is PNG, not JPEG.
   { src: 'profile-cutout.png', name: 'cutout', widths: [320, 480, 645], alpha: true },
 ]
 

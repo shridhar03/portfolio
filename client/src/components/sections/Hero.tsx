@@ -184,9 +184,9 @@ export function Hero() {
                 widths={[320, 480, 645]}
                 sizes="(min-width: 1024px) 25rem, (min-width: 640px) 20rem, 16rem"
                 width={645}
-                height={1010}
+                height={1184}
                 priority
-                alt="Shridhar Chavan smiling, hands in the pockets of a navy jacket"
+                alt="Shridhar Chavan in a black suit and tie, walking and looking to the side"
                 className="h-auto w-full [mask-image:linear-gradient(to_bottom,black_72%,transparent)]"
               />
             </div>

@@ -168,7 +168,7 @@ Dark-first. `data-theme` on `<html>` is set before paint by an inline script in 
 ## v3 "Ember" look (from the owner's reference video)
 
 - **Hero:** giant `SHRIDHAR` (`[data-mega]`, decorative, letters rise on load) behind the cut-out portrait
-  (`assets-raw/profile-cutout.png`, background removed with rembg `u2net_human_seg`; `npm run images` makes
+  (`assets-raw/profile-cutout.png`, cut from the suit photo `assets-raw/profile-suit.png` with rembg `u2net_human_seg`; `npm run images` makes
   `cutout-*.avif|webp|png`, preloaded in `index.html`, the LCP element). Left: name `h1`, role box, lead,
   buttons. Right: "Right now" panel (`profile.now`) and three highlight tiles (`profile.highlights`, real
   resume facts only). Red glow + `.grid-floor` + a faint Sahyadri ridge on the horizon. On phones the
