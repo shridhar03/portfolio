@@ -25,8 +25,11 @@ import {
 import { useChat } from '@/providers/chat-context'
 import { useIntro } from '@/providers/intro-context'
 import { asset } from '@/lib/base'
+import { withArticle } from '@/lib/article'
 
 const MEGA = 'SHRIDHAR'
+/** "I'm a MERN Developer", "I'm an Assistant Professor"… */
+const roles = profile.roles.map(withArticle)
 
 export function Hero() {
   const root = useRef<HTMLElement>(null)
@@ -171,8 +174,8 @@ export function Hero() {
             className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 font-heading text-lg font-semibold text-muted"
             data-hero-fade
           >
-            <span>I&apos;m a</span>
-            <RoleRotator roles={profile.roles} />
+            <span>I&apos;m</span>
+            <RoleRotator roles={roles} />
           </p>
           <p className="mt-5 max-w-md text-muted" data-hero-fade>
             I studied Economics, then computers. Now I build web apps with MongoDB, Express, React

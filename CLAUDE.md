@@ -35,7 +35,7 @@ only use content from that spec. Unknown project details stay as `TODO`.
 ├─ scripts/        optimize-images.mjs (`npm run images`): assets-raw → client/public/img AVIF/WebP/JPEG;
 │                  brand-assets.mjs (`npm run brand`): og.jpg, app icons, site.webmanifest via Playwright
 ├─ e2e/            Playwright smoke tests + axe (playwright.config.ts at the root)
-└─ assets-raw/     source photos (profile-hills.jpg, speaking.jpg). Optimised copies go to client/public/img in Phase 2
+└─ assets-raw/     source photos (profile-suit.png → profile + cutout, speaking.jpg). Optimised copies go to client/public/img in Phase 2
 ```
 
 ## Commands

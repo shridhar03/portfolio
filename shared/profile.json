@@ -104,7 +104,14 @@
     "name": "Shridhar Sudam Chavan",
     "shortName": "Shridhar Chavan",
     "tagline": "MERN Developer · AI/ML & NLP Enthusiast · Vibe Coder",
-    "roles": ["MERN Developer", "AI/ML Explorer", "NLP Builder", "Vibe Coder"],
+    "roles": [
+      "MERN Developer",
+      "Assistant Professor",
+      "Freelancer",
+      "AI/ML Explorer",
+      "NLP Builder",
+      "Vibe Coder"
+    ],
     "location": "Satara, Maharashtra, India",
     "email": "shridharchavan03@gmail.com",
     "linkedin": "https://www.linkedin.com/in/shridhar-chavan/",
