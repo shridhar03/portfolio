@@ -6,15 +6,15 @@ import { Picture } from '@/components/Picture'
 import { DIST, GSAP_EASE, gsap, MOTION_OK } from '@/lib/motion'
 import { walkFrameUrl, WALK_FRAMES, pickFrame } from '@/lib/walk'
 
-/** The giant word behind the walk: the surname, so it doesn't repeat the hero's first name. */
-const BACKDROP = profile.name.split(' ').at(-1)!.toUpperCase()
+/** The giant word behind the walk: the first name, the same as behind the hero portrait. */
+const BACKDROP = profile.name.split(' ')[0]!.toUpperCase()
 
 /**
  * "Welcome to my world": a dark, red-rim-lit silhouette walks toward the camera, then the lights come
  * up on Shridhar's real photo. The walk comes from an AI-generated clip (assets-raw/video/walk.mp4)
  * whose face drifts from his, so its frames are baked as silhouettes (no face shown) and the reveal
  * is always a real photo. 96-frame WebP sequence with alpha. Scroll drives the
- * walk on a canvas (the same frame on every browser, no video seeking), the surname rises behind
+ * walk on a canvas (the same frame on every browser, no video seeking), SHRIDHAR rises behind
  * him, and the next section slides up over the stage while it sinks back (sticky + negative margin,
  * so the overlap also works without JS). Reduced motion and no-JS get the real photo.
  * The stage is always dark (data-theme="dark"), like a cinema.
@@ -80,7 +80,7 @@ export function WalkIn() {
       io.observe(el)
 
       // One scrubbed timeline across the pinned stretch (section height minus one screen).
-      // 0 → .46 he walks in; the surname rises behind him; the copy lands; from .55 the next
+      // 0 → .46 he walks in; SHRIDHAR rises behind him; the copy lands; from .55 the next
       // section slides over and the stage sinks back and dims (transform + opacity only).
       const walk = { f: 0 }
       const tl = gsap.timeline({
@@ -177,7 +177,7 @@ export function WalkIn() {
             <span className="h-10 w-px animate-pulse bg-gradient-to-b from-accent to-transparent" />
           </p>
 
-          {/* The surname, huge, behind him. Decorative: the heading above names the section. */}
+          {/* The first name, huge, behind him. Decorative: the heading above names the section. */}
           <p
             aria-hidden
             className="pointer-events-none absolute inset-x-0 top-[30%] flex justify-center overflow-hidden font-display text-[clamp(6rem,1rem+24vw,26rem)] leading-[0.86] whitespace-nowrap select-none sm:top-[22%]"

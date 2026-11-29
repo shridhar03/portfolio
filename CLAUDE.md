@@ -214,7 +214,7 @@ Dark-first. `data-theme` on `<html>` is set before paint by an inline script in 
   with a red rim light and the walk ends by cross-fading to a real photo (`[data-walk-real]`). Never
   show the clip's face. A 320svh section with a sticky,
   always-dark stage (`data-theme="dark"`): scroll draws the frames on a canvas (`lib/walk.ts`
-  `pickFrame`, loaded only when the stage is 1.5 screens away), the surname rises behind him and the
+  `pickFrame`, loaded only when the stage is 1.5 screens away), SHRIDHAR rises behind him and the
   copy lands. The section has `-mb-[100svh]`, so that panel (`z-10` in `HomePage`) slides up over the pinned stage while it sinks back: the "stacked panels"
   transition from the owner's reference video. No-JS / reduced motion: the real photo.
 - **Work** (`sections/Projects.tsx`, id stays `projects`): projects with a `cover` are landing-page
