@@ -82,7 +82,7 @@ describe('projects', () => {
     expect(res.status).toBe(200)
     expect(res.body.projects.map((p: { slug: string }) => p.slug).slice(0, 2)).toEqual([
       'vertex-technologies',
-      'rajeshahi-vivah',
+      'masternotes-ugc-net',
     ])
   })
   it('gets one project by slug', async () => {
