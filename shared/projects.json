@@ -1,11 +1,50 @@
 [
   {
+    "slug": "vertex-technologies",
+    "title": "Vertex Technologies",
+    "summary": "A 3D marketing and admissions website for a computer science institute in Satara, with Python and Java Full Stack course pages.",
+    "category": "3D website",
+    "status": "shipped",
+    "order": 1,
+    "year": "2026",
+    "cover": "vertex-technologies",
+    "stack": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "React Three Fiber",
+      "three.js",
+      "GSAP",
+      "Lenis",
+      "Radix UI",
+      "Supabase",
+      "Zod"
+    ],
+    "highlights": [
+      "One persistent React Three Fiber canvas that morphs between scenes as you move through the pages",
+      "Capability tiers for desktop, phones and low-end devices, with a still image first and 3D loaded only after the first interaction",
+      "Enquiry form backed by a Supabase Edge Function with Zod validation, rate limiting and row-level security",
+      "Home, Python Full Stack, Java Full Stack, About and Admissions pages, all edited from content files",
+      "WCAG 2.2 AA target, light and dark themes, and reduced motion turns off 3D and smooth scroll"
+    ],
+    "caseStudy": {
+      "problem": "A local computer science institute needed a site that turns visitors into course enquiries and feels as modern as the skills it teaches.",
+      "approach": "Next.js 16 with React 19, Tailwind CSS 4 and Radix-based UI, a single React Three Fiber canvas with GSAP and Lenis for scroll motion, and a Supabase Edge Function that validates and stores enquiries. Courses, contact details and copy live in content files.",
+      "outcome": "Live on GitHub Pages as a static export deployed by a GitHub Actions workflow, with a WhatsApp fallback for enquiries."
+    },
+    "links": {
+      "live": "https://shridhar03.github.io/vertex-website/",
+      "repo": "https://github.com/shridhar03/vertex-website"
+    }
+  },
+  {
     "slug": "rajeshahi-vivah",
     "title": "Rajeshahi Vivah",
     "summary": "A cinematic, scroll-driven 3D wedding invitation for a royal Maratha wedding, in Marathi, English and Hindi.",
     "category": "3D web experience",
     "status": "shipped",
-    "order": 1,
+    "order": 2,
     "year": "2026",
     "cover": "rajeshahi-vivah",
     "stack": [
@@ -44,7 +83,7 @@
     "summary": "An immersive three.js website for a pure-vegetarian hotel and restaurant inspired by the Godavari river.",
     "category": "3D website",
     "status": "shipped",
-    "order": 2,
+    "order": 3,
     "year": "2026",
     "cover": "hotel-godavari",
     "stack": ["three.js", "GLSL", "JavaScript", "Vite", "GSAP", "Lenis", "Tailwind CSS"],
@@ -71,7 +110,7 @@
     "summary": "An exam-prep web app for UGC NET Paper 1 and CS Paper 2, with a step-by-step guide site.",
     "category": "Web app",
     "status": "shipped",
-    "order": 3,
+    "order": 4,
     "year": "2026",
     "cover": "masternotes-ugc-net",
     "stack": ["TypeScript", "Vercel", "Vite", "JavaScript", "Tailwind CSS", "Playwright"],
@@ -98,7 +137,7 @@
     "summary": "A MERN portfolio with an AI chatbot and NLP, built to prove the stack rather than just list it.",
     "category": "Case study",
     "status": "in-progress",
-    "order": 4,
+    "order": 5,
     "year": "2026",
     "cover": "this-portfolio",
     "stack": ["React 19", "TypeScript", "Tailwind v4", "Express", "MongoDB", "Claude API", "NLP"],
@@ -124,7 +163,7 @@
     "summary": "A single-page wedding invitation with a temple entry, scroll animation and an original bhajan.",
     "category": "Animated website",
     "status": "shipped",
-    "order": 5,
+    "order": 6,
     "year": "2026",
     "cover": "ram-mandir-invite",
     "stack": ["HTML", "CSS", "JavaScript", "GSAP", "ScrollTrigger"],
@@ -150,7 +189,7 @@
     "summary": "A royal-gateway wedding invitation for Sanjana and Shubham: tap to open the gate, then scroll through the celebration.",
     "category": "Animated website",
     "status": "shipped",
-    "order": 6,
+    "order": 7,
     "year": "2026",
     "cover": "sanjana-shubham-wedding",
     "stack": ["HTML", "CSS", "JavaScript", "Canvas"],
@@ -176,7 +215,7 @@
     "summary": "A 3D-animated wedding invitation that guests open by blowing on their phone's microphone.",
     "category": "Interactive website",
     "status": "shipped",
-    "order": 7,
+    "order": 8,
     "year": "2026",
     "cover": "wedding-invite-3d",
     "stack": ["HTML", "CSS", "JavaScript", "Web Audio API", "SVG"],
@@ -203,7 +242,7 @@
     "summary": "A command-driven interface for a Solana trading bot, backed by an Express and MySQL API.",
     "category": "Full stack",
     "status": "shipped",
-    "order": 8,
+    "order": 9,
     "year": "2024",
     "stack": ["JavaScript", "HTML", "CSS", "Node.js", "Express", "MySQL"],
     "highlights": [
@@ -226,7 +265,7 @@
     "summary": "A mathematical calculator that finds optimal solutions to complex problems.",
     "category": "Web app",
     "status": "shipped",
-    "order": 9,
+    "order": 10,
     "year": "2023",
     "stack": ["Next.js", "React", "JavaScript", "Sass", "Math.js", "Firebase"],
     "caseStudy": {
@@ -245,7 +284,7 @@
     "summary": "An interactive e-commerce application.",
     "category": "Web app",
     "status": "shipped",
-    "order": 10,
+    "order": 11,
     "stack": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
     "caseStudy": {
       "problem": "Shoppers need a simple, interactive way to browse products and place orders online.",
@@ -263,7 +302,7 @@
     "summary": "TODO: coming soon.",
     "category": "AI/ML",
     "status": "coming-soon",
-    "order": 11,
+    "order": 12,
     "stack": [],
     "caseStudy": null,
     "links": {}
@@ -274,7 +313,7 @@
     "summary": "TODO: coming soon.",
     "category": "NLP",
     "status": "coming-soon",
-    "order": 12,
+    "order": 13,
     "stack": [],
     "caseStudy": null,
     "links": {}
