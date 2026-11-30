@@ -125,10 +125,10 @@ test('home sections and contact form', async ({ page }) => {
 test('project card opens its case study', async ({ page }) => {
   const errors = await visit(page, '/#projects')
   // The first Work card (the wall scrolls sideways, so later cards start off-screen on desktop).
-  await page.locator('a[href="/projects/rajeshahi-vivah"]').first().click()
-  await expect(page).toHaveURL(/\/projects\/rajeshahi-vivah$/)
-  await expect(page.getByRole('heading', { level: 1, name: 'Rajeshahi Vivah' })).toBeVisible()
-  await expect(page).toHaveTitle('Rajeshahi Vivah · Shridhar Chavan')
+  await page.locator('a[href="/projects/vertex-technologies"]').first().click()
+  await expect(page).toHaveURL(/\/projects\/vertex-technologies$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'Vertex Technologies' })).toBeVisible()
+  await expect(page).toHaveTitle('Vertex Technologies · Shridhar Chavan')
   await axe(page)
   expect(errors).toEqual([])
 })
